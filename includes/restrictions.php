@@ -377,18 +377,18 @@ function pmpro_bp_restrict_rest_api_group_viewing( $response, $handler, $request
 	}
 
 	// WordPress matches REST routes case-insensitively, so compare them that way too.
-	if ( ! preg_match( '#^/' . preg_quote( bp_rest_namespace(), '#' ) . '/[^/]+/groups(?:/(\d+)(?:/.*)?)?/?$#i', $request->get_route(), $matches ) ) {
+	if ( ! preg_match( '#^/' . preg_quote( bp_rest_namespace(), '#' ) . '/[^/]+/groups(?:/(\d+|me|invites)(?:/.*)?)?/?$#i', $request->get_route(), $matches ) ) {
 		return $response;
 	}
 
 	$user_id = get_current_user_id();
-	if ( ! isset( $matches[1] ) ) {
-		// The list of groups.
+	if ( ! isset( $matches[1] ) || 'me' === strtolower( $matches[1] ) ) {
+		// The list of groups, or the user's own groups like the Groups tab on their profile.
 		$can_view = pmpro_bp_user_can( 'groups_page_viewing', $user_id );
 	} else {
-		// A single group. BuddyPress uses the group_id or id parameter over the ID in the route, so check both.
+		// A single group, or a group's invites. BuddyPress uses the group_id or id parameter over the ID in the route, so check both.
 		$param_id  = $request->get_param( 'group_id' ) ? $request->get_param( 'group_id' ) : $request->get_param( 'id' );
-		$group_ids = array_unique( array( (int) $matches[1], (int) $param_id ) );
+		$group_ids = array_filter( array_unique( array( (int) $matches[1], (int) $param_id ) ) );
 		$can_view  = true;
 		foreach ( $group_ids as $group_id ) {
 			if ( ! pmpro_bp_user_can_view_group( $group_id, $user_id ) ) {
