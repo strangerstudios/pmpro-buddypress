@@ -2,24 +2,24 @@
 # This file is distributed under the same license as the Paid Memberships Pro - BuddyPress & BuddyBoss Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - BuddyPress & BuddyBoss Add On 1.6.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T14:44:14+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T20:31:41+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - BuddyPress & BuddyBoss Add On 1.6.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-buddypress\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 msgid "Paid Memberships Pro - BuddyPress Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-buddypress.php
+#: pmpro-buddypress.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/buddypress-integration"
 msgstr ""
 
@@ -28,12 +28,12 @@ msgid "Manage access to your BuddyPress Community using Paid Memberships Pro."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-buddypress.php
+#: pmpro-buddypress.php:13
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-buddypress.php
+#: pmpro-buddypress.php:15
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -113,8 +113,8 @@ msgstr ""
 
 #: includes/membership-level-settings.php:114
 #: includes/membership-level-settings.php:119
-#: includes/pmpro-buddypress-settings.php:173
 #: includes/membership-level-settings.php:123
+#: includes/pmpro-buddypress-settings.php:173
 #: includes/pmpro-buddypress-settings.php:177
 msgid "Member Types"
 msgstr ""
@@ -198,7 +198,6 @@ msgstr ""
 #: includes/membership-level-settings.php:381
 #: includes/membership-level-settings.php:401
 #: includes/membership-level-settings.php:421
-#: includes/pmpro-buddypress-settings.php:136
 #: includes/membership-level-settings.php:285
 #: includes/membership-level-settings.php:306
 #: includes/membership-level-settings.php:327
@@ -207,7 +206,6 @@ msgstr ""
 #: includes/membership-level-settings.php:389
 #: includes/membership-level-settings.php:409
 #: includes/membership-level-settings.php:429
-#: includes/pmpro-buddypress-settings.php:139
 #: includes/membership-level-settings.php:291
 #: includes/membership-level-settings.php:312
 #: includes/membership-level-settings.php:333
@@ -222,7 +220,6 @@ msgstr ""
 #: includes/membership-level-settings.php:442
 #: includes/membership-level-settings.php:463
 #: includes/membership-level-settings.php:480
-#: includes/pmpro-buddypress-settings.php:288
 #: includes/membership-level-settings.php:304
 #: includes/membership-level-settings.php:325
 #: includes/membership-level-settings.php:346
@@ -233,6 +230,9 @@ msgstr ""
 #: includes/membership-level-settings.php:448
 #: includes/membership-level-settings.php:469
 #: includes/membership-level-settings.php:486
+#: includes/pmpro-buddypress-settings.php:136
+#: includes/pmpro-buddypress-settings.php:139
+#: includes/pmpro-buddypress-settings.php:288
 #: includes/pmpro-buddypress-settings.php:292
 msgid "No"
 msgstr ""
@@ -245,7 +245,6 @@ msgstr ""
 #: includes/membership-level-settings.php:382
 #: includes/membership-level-settings.php:402
 #: includes/membership-level-settings.php:422
-#: includes/pmpro-buddypress-settings.php:135
 #: includes/membership-level-settings.php:286
 #: includes/membership-level-settings.php:307
 #: includes/membership-level-settings.php:328
@@ -254,7 +253,6 @@ msgstr ""
 #: includes/membership-level-settings.php:390
 #: includes/membership-level-settings.php:410
 #: includes/membership-level-settings.php:430
-#: includes/pmpro-buddypress-settings.php:138
 #: includes/membership-level-settings.php:292
 #: includes/membership-level-settings.php:313
 #: includes/membership-level-settings.php:334
@@ -269,7 +267,6 @@ msgstr ""
 #: includes/membership-level-settings.php:443
 #: includes/membership-level-settings.php:464
 #: includes/membership-level-settings.php:481
-#: includes/pmpro-buddypress-settings.php:287
 #: includes/membership-level-settings.php:305
 #: includes/membership-level-settings.php:326
 #: includes/membership-level-settings.php:347
@@ -280,6 +277,9 @@ msgstr ""
 #: includes/membership-level-settings.php:449
 #: includes/membership-level-settings.php:470
 #: includes/membership-level-settings.php:487
+#: includes/pmpro-buddypress-settings.php:135
+#: includes/pmpro-buddypress-settings.php:138
+#: includes/pmpro-buddypress-settings.php:287
 #: includes/pmpro-buddypress-settings.php:291
 msgid "Yes"
 msgstr ""
@@ -529,6 +529,7 @@ msgstr ""
 #: includes/restrictions.php:294
 #: includes/restrictions.php:495
 #: includes/restrictions.php:739
+#: includes/restrictions.php:828
 msgid "Membership Level"
 msgid_plural "Membership Levels"
 msgstr[0] ""
@@ -543,29 +544,33 @@ msgstr[1] ""
 #: includes/restrictions.php:402
 #: includes/restrictions.php:506
 #: includes/restrictions.php:750
+#: includes/restrictions.php:401
+#: includes/restrictions.php:454
+#: includes/restrictions.php:488
+#: includes/restrictions.php:839
 msgid "This content is restricted."
 msgstr ""
 
 #. Plugin Name of the plugin
-#: pmpro-buddypress.php
+#: pmpro-buddypress.php:5
 msgid "Paid Memberships Pro - BuddyPress & BuddyBoss Add On"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-buddypress.php
+#: pmpro-buddypress.php:9
 msgid "Restrict access to your BuddyPress or BuddyBoss Community using Paid Memberships Pro"
 msgstr ""
 
 #: includes/membership-level-settings.php:32
 #: includes/membership-level-settings.php:101
 #: includes/membership-level-settings.php:239
-#: includes/pmpro-buddypress-settings.php:116
 #: includes/membership-level-settings.php:245
 #: includes/membership-level-settings.php:252
-#: includes/pmpro-buddypress-settings.php:265
 #: includes/membership-level-settings.php:36
 #: includes/membership-level-settings.php:105
 #: includes/membership-level-settings.php:258
+#: includes/pmpro-buddypress-settings.php:116
+#: includes/pmpro-buddypress-settings.php:265
 #: includes/pmpro-buddypress-settings.php:269
 msgid "Note: These settings apply to sites running BuddyPress or BuddyBoss."
 msgstr ""
