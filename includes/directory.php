@@ -33,7 +33,12 @@ function pmpro_bp_bp_pre_user_query_construct( $query_array ) {
 
 		// The same request loads lists of specific users, like a user's friends or friend requests and a group's members or admins.
 		// BuddyPress only uses user_id when the Friends component is active.
-		if ( $query_array instanceof BP_Group_Member_Query || ( ! empty( $query_array->query_vars['user_id'] ) && bp_is_active( 'friends' ) ) || ! empty( $query_array->query_vars['include'] ) || ! empty( $query_array->query_vars['user_ids'] ) ) {
+		if ( $query_array instanceof BP_Group_Member_Query || ( ! empty( $query_array->query_vars['user_id'] ) && bp_is_active( 'friends' ) ) || ! empty( $query_array->query_vars['user_ids'] ) ) {
+			return;
+		}
+
+		// Friend requests and BuddyBoss mutual connections set include. Searches like BP Profile Search set it too, so only skip it for those lists.
+		if ( ! empty( $query_array->query_vars['include'] ) && ( bp_is_user_friend_requests() || ( function_exists( 'bp_is_user_mutual_friends' ) && bp_is_user_mutual_friends() ) ) ) {
 			return;
 		}
 	}
