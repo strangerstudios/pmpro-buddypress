@@ -469,11 +469,16 @@ function pmpro_bp_restrict_ajax_group_viewing() {
 		return;
 	}
 
-	if ( bp_is_group() ) {
+	$is_groups_filter = doing_action( 'wp_ajax_groups_filter' ) || doing_action( 'wp_ajax_nopriv_groups_filter' );
+
+	// The group's membership requests and BuddyBoss subgroups are loaded with groups_filter but only list things in the group.
+	$is_group_list = ! $is_groups_filter || ( isset( $_POST['template'] ) && in_array( $_POST['template'], array( 'group_requests', 'group_subgroups' ), true ) );
+
+	if ( bp_is_group() && $is_group_list ) {
 		// A list in a single group, like its members.
 		$can_view = pmpro_bp_user_can_view_group( bp_get_current_group_id() );
-	} elseif ( doing_action( 'wp_ajax_groups_filter' ) || doing_action( 'wp_ajax_nopriv_groups_filter' ) ) {
-		// A list of groups, like the Groups page or a user's groups.
+	} elseif ( $is_groups_filter ) {
+		// A list of groups, like the Groups page or a user's groups. The request can say it was sent from a group page and still load every group.
 		$can_view = pmpro_bp_user_can( 'groups_page_viewing' );
 	} else {
 		return;

@@ -37,8 +37,8 @@ function pmpro_bp_bp_pre_user_query_construct( $query_array ) {
 			return;
 		}
 
-		// Friend requests and BuddyBoss mutual connections set include. Searches like BP Profile Search set it too, so only skip it for those lists.
-		if ( ! empty( $query_array->query_vars['include'] ) && ( bp_is_user_friend_requests() || ( function_exists( 'bp_is_user_mutual_friends' ) && bp_is_user_mutual_friends() ) ) ) {
+		// A user's own friend requests and BuddyBoss mutual connections set include. Searches like BP Profile Search set it too, so only skip it for those lists.
+		if ( ! empty( $query_array->query_vars['include'] ) && ( ( bp_is_user_friend_requests() && bp_is_my_profile() ) || ( function_exists( 'bp_is_user_mutual_friends' ) && bp_is_user_mutual_friends() ) ) ) {
 			return;
 		}
 	}
