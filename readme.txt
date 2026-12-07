@@ -4,7 +4,7 @@ Tags: community, private community, paid memberships pro, buddypress, buddyboss,
 Requires at least: 5.2
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 1.6.3
+Stable tag: 1.6.4
 
 Restrict access to communities in BuddyPress & BuddyBoss for free or premium members with the top WordPress membership plugin Paid Memberships Pro
 
@@ -140,6 +140,11 @@ Navigate to Memberships > PMPro BuddyPress and locate the "Non-member User Setti
 3. **Group and Member Type Settings** - Add or Invite Members to Groups and Assign Member Types by Membership Level under Memberships > Settings > Levels > Edit.
 
 == Changelog ==
+= 1.6.4 - 2026-12-07 =
+* BUG FIX: Fixed an issue where members pending approval or denied in the Approval Process Add On could get their level's BuddyPress access in AJAX requests, such as joining groups and sending private messages. #140 (@dparker1005)
+* BUG FIX: The Groups Page Viewing, Single Group Viewing and Include in Member Directory settings now apply to the BuddyPress and BuddyBoss REST APIs. Group requests are refused for users who can't view groups, and member lists for non-admins only include users in the member directory. This also affects the Dynamic Groups and Dynamic Members widgets and the BuddyBoss App. #141 (@dparker1005)
+* BUG FIX: The Groups Page Viewing, Single Group Viewing and Include in Member Directory settings now apply to the BuddyPress AJAX requests that load lists of groups and members, including on pages other than the Members page and in BP Profile Search results. #142 (@dparker1005)
+
 = 1.6.3 - 2026-11-18 =
 * SECURITY: Content of restricted posts and their comments is no longer shown in the activity stream on this site to users without access. #139 (@dparker1005)
 

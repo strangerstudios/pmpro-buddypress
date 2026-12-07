@@ -359,7 +359,7 @@ add_filter( 'rest_request_before_callbacks', 'pmpro_bp_lockdown_rest_api', 10, 3
  * The REST API doesn't load BuddyPress pages, so pmpro_bp_restrict_group_viewing() doesn't run for it.
  * Covers reading the list of groups and reading anything under a single group, like its members.
  *
- * @since TBD
+ * @since 1.6.4
  *
  * @param WP_REST_Response|WP_HTTP_Response|WP_Error|mixed $response Result to send to the client.
  * @param array                                            $handler  Route handler used for the request.
@@ -462,7 +462,7 @@ add_action( 'admin_init', 'pmpro_bp_lockdown_ajax', 20 );
  * These requests don't load the groups pages, so pmpro_bp_restrict_group_viewing() doesn't run for them.
  * BuddyPress sets up the group from the page the request says it was sent from.
  *
- * @since TBD
+ * @since 1.6.4
  */
 function pmpro_bp_restrict_ajax_group_viewing() {
 	if ( ! function_exists( 'groups_is_user_member' ) || ! function_exists( 'pmpro_getMembershipLevelForUser' ) ) {

@@ -52,7 +52,7 @@ function pmpro_bp_bp_pre_user_query_construct( $query_array ) {
  *
  * The REST API doesn't load the Members page, so pmpro_bp_bp_pre_user_query_construct() doesn't run for it.
  *
- * @since TBD
+ * @since 1.6.4
  *
  * @param array           $args    The arguments for the members query.
  * @param WP_REST_Request $request The REST API request.
@@ -86,7 +86,7 @@ add_filter( 'bp_rest_members_get_items_query_args', 'pmpro_bp_rest_members_get_i
 /**
  * Limit a list of user IDs to the users in the member directory.
  *
- * @since TBD
+ * @since 1.6.4
  *
  * @param array|string|bool $include User IDs as an array or comma-separated string, or an empty value for no list.
  * @return array The user IDs that are in the directory. array( 0 ) if there are none.
